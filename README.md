@@ -1,19 +1,19 @@
 # Fight Club TC Editor
 
-Windowsos FiveM timecycle-szerkesztő, égbolt-, felhő-, köd- és fénybeállításokhoz.
+Windows FiveM timecycle editor for sky, cloud, fog, and lighting settings.
 
-## Fordítás
+## Building
 
-A fordításhoz Windows és .NET 8 SDK szükséges.
+Windows and the .NET 8 SDK are required to build the project.
 
     dotnet build FightClub_TC.csproj -c Release
 
-## Futtatás
+## Running
 
     dotnet run --project FightClub_TC.csproj
 
-## Önálló Windows build
+## Standalone Windows Build
 
     dotnet publish FightClub_TC.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
 
-A fordítási kimenet az obj és bin könyvtárakba kerül.
+The build output is generated in the `obj` and `bin` directories.
